@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>FitZone Gym</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+
+    <div class="container">
+
+      <nav>
+
+        <div class="logo">FitZone</div>
+
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+      </nav>
+
+    </div>
+
+  </header>
+
+  <section class="hero container" id="home">
+
+    <div class="hero-text">
+
+      <h1>
+        Transform Your Body <br>
+        With <span>FitZone Gym</span>
+      </h1>
+
+      <p>
+        Build strength, improve fitness, and achieve your goals with professional trainers and modern gym equipment in a motivating environment.
+      </p>
+
+    </div>
+
+    <div class="hero-image">
+
+      <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1200&auto=format&fit=crop" alt="Gym">
+
+    </div>
+
+  </section>
+
+  <section class="pricing" id="pricing">
+
+    <div class="container">
+
+      <div class="section-title">
+
+        <h2>Membership Plans</h2>
+
+        <p>Choose the perfect plan for your fitness journey</p>
+
+      </div>
+
+      <div class="pricing-cards">
+
+        <div class="card">
+
+          <h3>Basic</h3>
+
+          <div class="price">300 EGP</div>
+
+          <p>1 Month Access</p>
+
+          <p>Gym Equipment</p>
+
+          <p>Locker Access</p>
+
+        </div>
+
+        <div class="card">
+
+          <h3>Standard</h3>
+
+          <div class="price">750 EGP</div>
+
+          <p>3 Months Access</p>
+
+          <p>Free Coach Support</p>
+
+          <p>Nutrition Tips</p>
+
+        </div>
+
+        <div class="card">
+
+          <h3>Premium</h3>
+
+          <div class="price">1200 EGP</div>
+
+          <p>6 Months Access</p>
+
+          <p>Personal Trainer</p>
+
+          <p>Full Support</p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="bmi-section">
+
+    <div class="container">
+
+      <div class="section-title">
+
+        <h2>BMI Calculator</h2>
+
+        <p>Check if your weight is suitable for your height</p>
+
+      </div>
+
+      <div class="bmi-box">
+
+        <input type="number" id="height" placeholder="Enter Height (cm)">
+
+        <input type="number" id="weight" placeholder="Enter Weight (kg)">
+
+        <button onclick="calculateBMI()">Calculate BMI</button>
+
+        <h3 id="result"></h3>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="contact" id="contact">
+
+    <div class="container">
+
+      <div class="contact-box">
+
+        <h3>Contact Us</h3>
+
+        <p> Address: Mallawi, Al Fayrouz Hall ST, Minya, Egypt</p>
+
+        <p> Phone: +20 128 855 8537</p>
+
+        <p> Working Hours: Daily From 8AM To 12AM</p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <footer>
+
+    <p>© 2026 FitZone Gym | Designed By Youssef Ehab</p>
+
+  </footer>
+
+  <script src="js.js"></script>
+
+</body>
+</html>

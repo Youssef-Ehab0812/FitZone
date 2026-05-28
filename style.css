@@ -1,0 +1,244 @@
+*{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins',sans-serif;
+    }
+
+    html{
+      scroll-behavior:smooth;
+    }
+
+    body{
+      background:#0f0f0f;
+      color:white;
+    }
+
+    .container{
+      width:90%;
+      max-width:1200px;
+      margin:auto;
+    }
+
+    header{
+      padding:20px 0;
+      background:#111;
+      position:sticky;
+      top:0;
+      z-index:100;
+    }
+
+    nav{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    .logo{
+      font-size:28px;
+      font-weight:700;
+      color:#ff3c00;
+    }
+
+    .nav-links{
+      display:flex;
+      gap:25px;
+      list-style:none;
+    }
+
+    .nav-links a{
+      color:white;
+      text-decoration:none;
+      transition:0.3s;
+    }
+
+    .nav-links a:hover{
+      color:#ff3c00;
+    }
+
+    .hero{
+      min-height:90vh;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:40px;
+      padding:60px 0;
+      flex-wrap:wrap;
+    }
+
+    .hero-text{
+      flex:1;
+    }
+
+    .hero-text h1{
+      font-size:60px;
+      line-height:1.2;
+      margin-bottom:20px;
+    }
+
+    .hero-text span{
+      color:#ff3c00;
+    }
+
+    .hero-text p{
+      color:#ccc;
+      margin-bottom:30px;
+      line-height:1.8;
+      max-width:600px;
+    }
+
+    .hero-image{
+      flex:1;
+    }
+
+    .hero-image img{
+      width:100%;
+      border-radius:20px;
+    }
+
+    .section-title{
+      text-align:center;
+      margin-bottom:50px;
+    }
+
+    .section-title h2{
+      font-size:40px;
+      margin-bottom:10px;
+    }
+
+    .section-title p{
+      color:#aaa;
+    }
+
+    .pricing{
+      padding:80px 0;
+    }
+
+    .pricing-cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background:#1a1a1a;
+      padding:35px;
+      border-radius:18px;
+      text-align:center;
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-8px);
+      border:1px solid #ff3c00;
+    }
+
+    .card h3{
+      font-size:28px;
+      margin-bottom:15px;
+    }
+
+    .price{
+      font-size:40px;
+      color:#ff3c00;
+      margin-bottom:20px;
+      font-weight:700;
+    }
+
+    .card p{
+      color:#ccc;
+      margin-bottom:12px;
+    }
+
+    .bmi-section{
+      padding:80px 0;
+    }
+
+    .bmi-box{
+      background:#1a1a1a;
+      padding:40px;
+      border-radius:20px;
+      max-width:500px;
+      margin:auto;
+      text-align:center;
+    }
+
+    .bmi-box input{
+      width:100%;
+      padding:15px;
+      margin-bottom:20px;
+      border:none;
+      border-radius:10px;
+      outline:none;
+      background:#111;
+      color:white;
+      font-size:16px;
+    }
+
+    .bmi-box button{
+      width:100%;
+      padding:15px;
+      border:none;
+      border-radius:10px;
+      background:#ff3c00;
+      color:white;
+      font-size:18px;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    .bmi-box button:hover{
+      background:#ff5722;
+    }
+
+    #result{
+      margin-top:25px;
+      font-size:24px;
+      font-weight:600;
+    }
+
+    .contact{
+      padding:80px 0;
+    }
+
+    .contact-box{
+      background:#1a1a1a;
+      padding:40px;
+      border-radius:20px;
+      text-align:center;
+    }
+
+    .contact-box h3{
+      font-size:32px;
+      margin-bottom:20px;
+    }
+
+    .contact-box p{
+      color:#ccc;
+      margin-bottom:15px;
+      font-size:18px;
+    }
+
+    footer{
+      padding:25px 0;
+      text-align:center;
+      background:#111;
+      margin-top:50px;
+      color:#aaa;
+    }
+
+    @media(max-width:768px){
+
+      .hero{
+        flex-direction:column;
+      }
+
+      .hero-text h1{
+        font-size:40px;
+      }
+
+      .nav-links{
+        display:none;
+      }
+
+    }
